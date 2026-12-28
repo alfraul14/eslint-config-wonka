@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.6](https://github.com/alfraul14/eslint-config-wonka/compare/v1.3.5...v1.3.6) (2026-12-28)
+
+
+### Bug Fixes
+
+* vulnerabilities 27-12-26 ([9906c5d](https://github.com/alfraul14/eslint-config-wonka/commit/9906c5da218f230ba53bd3f97b46b94bdcb965be))
+
 ## [1.3.5](https://github.com/alfraul14/eslint-config-wonka/compare/v1.3.4...v1.3.5) (2026-10-13)
 
 
